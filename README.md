@@ -74,6 +74,7 @@ The project was implemented using the following tools and libraries:
 ---
 
 ## Project Structure
+```
 Quantitative-Research-JPMorgan-Chase-Co/
 │
 ├── python files/
@@ -84,7 +85,7 @@ Quantitative-Research-JPMorgan-Chase-Co/
 │
 ├── README.md
 └── data
-
+```
 ---
 
 ## Key Insights & Learning Outcomes
